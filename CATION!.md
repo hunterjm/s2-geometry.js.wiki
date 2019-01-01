@@ -1,0 +1,1 @@
+This is a  **Not updated git repository**! the last version is at https://git.coolaj86.com/coolaj86/s2-geometry.js/releases
